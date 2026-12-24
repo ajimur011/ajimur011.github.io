@@ -1,0 +1,625 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>中国水墨画电影_水墨美学动画电影_东方诗意影像</title>
+<meta name="description" content="中国水墨画电影专题：梳理水墨动画电影的东方美学脉络，介绍经典作品、创作技法与当代影像实践，呈现留白、气韵与诗意叙事。">
+<meta name="keywords" content="中国水墨画电影,水墨动画,东方美学,动画电影,水墨美学">
+<meta name="author" content="墨影志">
+<meta property="og:title" content="中国水墨画电影_水墨美学动画电影_东方诗意影像">
+<meta property="og:description" content="从留白、气韵到当代数字水墨，系统呈现中国水墨画电影的技法、作品与美学脉络。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#1b2430;
+  --ink-soft:#3a4656;
+  --paper:#eef2f4;
+  --paper-2:#e3e9ed;
+  --mist:#c9d6dd;
+  --accent:#2f6d6a;
+  --accent-2:#c4553d;
+  --gold:#b08b46;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(27,36,48,.12);
+  --maxw:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",Georgia,serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.85;
+  font-size:clamp(15px,.6vw + 14px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--accent);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent-2);outline-offset:3px;border-radius:4px}
+h1,h2,h3{line-height:1.3;letter-spacing:.02em;margin:0 0 .6em}
+h1{font-size:clamp(1.9rem,4vw,3.1rem)}
+h2{font-size:clamp(1.4rem,2.4vw,2rem)}
+h3{font-size:clamp(1.05rem,1.4vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(100% - 2.2rem,var(--maxw));margin-inline:auto}
+.seal{
+  display:inline-block;background:var(--accent-2);color:#fff;border-radius:6px;
+  padding:.1em .45em;font-size:.8em;letter-spacing:.15em;vertical-align:middle;
+}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(238,242,244,.9);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--mist);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{font-size:1.35rem;font-weight:700;color:var(--ink);letter-spacing:.08em;display:flex;align-items:center;gap:.5rem}
+.logo::before{
+  content:"";width:.9em;height:.9em;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,var(--accent),#143a38 70%);
+}
+.nav-toggle{
+  display:none;background:var(--ink);color:#fff;border:0;border-radius:8px;
+  padding:.45rem .8rem;font-size:.95rem;cursor:pointer;font-family:inherit;
+}
+.nav-links{list-style:none;display:flex;gap:.3rem;margin:0;padding:0;flex-wrap:wrap}
+.nav-links a{
+  display:block;padding:.4rem .85rem;border-radius:999px;color:var(--ink-soft);
+  font-size:.95rem;transition:.25s;
+}
+.nav-links a:hover,.nav-links a:focus{background:var(--mist);color:var(--ink);text-decoration:none}
+.nav-links a[aria-current="true"]{background:var(--accent);color:#fff}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav-links{display:none;width:100%;flex-direction:column;gap:.15rem;padding:.4rem 0 .8rem}
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.65rem .9rem;border-radius:8px}
+}
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(160deg,#dbe4e9 0%,var(--paper) 45%,#e9eef0 100%)}
+.hero-inner{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;padding:3.2rem 0 3.6rem}
+.hero h1{margin-bottom:.35em}
+.hero .lead{font-size:1.08em;color:var(--ink-soft);max-width:34em}
+.hero-img{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);transform:rotate(-1.2deg)}
+.hero-img img{aspect-ratio:4/3;object-fit:cover}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0}
+.tag{
+  background:#fff;border:1px solid var(--mist);border-radius:999px;padding:.28rem .9rem;
+  font-size:.85rem;color:var(--ink-soft);cursor:pointer;transition:.25s;font-family:inherit;
+}
+.tag:hover{border-color:var(--accent);color:var(--accent)}
+.tag.active{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn{
+  display:inline-block;background:var(--accent);color:#fff;padding:.72rem 1.5rem;border-radius:999px;
+  font-size:1rem;font-family:inherit;border:0;cursor:pointer;transition:.25s;
+}
+.btn:hover{background:#1f504e;text-decoration:none;transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--accent);border:1.5px solid var(--accent)}
+.btn.ghost:hover{background:var(--accent);color:#fff}
+@media (max-width:900px){
+  .hero-inner{grid-template-columns:1fr;padding:2rem 0 2.6rem}
+  .hero-img{transform:none;order:-1}
+}
+/* section base */
+section{padding:3rem 0}
+.sec-head{max-width:46em;margin-bottom:1.8rem}
+.sec-head .eyebrow{font-size:.85rem;letter-spacing:.28em;color:var(--accent);margin-bottom:.4rem}
+.sec-alt{background:var(--paper-2)}
+/* search */
+.searchbar{display:flex;gap:.6rem;margin-bottom:1.4rem;flex-wrap:wrap}
+.searchbar input{
+  flex:1 1 220px;min-width:0;padding:.65rem 1rem;border:1px solid var(--mist);border-radius:999px;
+  font-family:inherit;font-size:1rem;background:#fff;color:var(--ink);
+}
+.searchbar input:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(47,109,106,.18)}
+.count{font-size:.9rem;color:var(--ink-soft);margin-bottom:1rem}
+/* grid cards */
+.grid{display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+.card{
+  background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--mist);
+  display:flex;flex-direction:column;transition:transform .3s,box-shadow .3s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.card figure{margin:0;overflow:hidden}
+.card img{aspect-ratio:16/10;object-fit:cover;transition:transform .6s}
+.card:hover img{transform:scale(1.06)}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0}
+.card-meta{font-size:.82rem;color:var(--accent);letter-spacing:.1em}
+.card-body p{color:var(--ink-soft);font-size:.95em;margin:0}
+.card-actions{display:flex;align-items:center;gap:.7rem;margin-top:auto;padding-top:.7rem;flex-wrap:wrap}
+.like-btn,.fav-btn{
+  background:var(--paper);border:1px solid var(--mist);border-radius:999px;
+  padding:.32rem .85rem;font-size:.86rem;cursor:pointer;font-family:inherit;color:var(--ink-soft);
+  transition:.25s;display:inline-flex;align-items:center;gap:.35rem;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.liked{background:var(--accent-2);border-color:var(--accent-2);color:#fff}
+.fav-btn.saved{background:var(--gold);border-color:var(--gold);color:#fff}
+.empty{display:none;padding:2rem;text-align:center;color:var(--ink-soft);background:#fff;border-radius:var(--radius);border:1px dashed var(--mist)}
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative;padding-left:1.6rem}
+.timeline::before{content:"";position:absolute;left:.42rem;top:.3rem;bottom:.3rem;width:2px;background:linear-gradient(var(--accent),var(--mist))}
+.timeline li{position:relative;padding:0 0 1.6rem 0}
+.timeline li::before{
+  content:"";position:absolute;left:-1.42rem;top:.55rem;width:.62rem;height:.62rem;border-radius:50%;
+  background:var(--paper);border:2px solid var(--accent);
+}
+.timeline h3{margin:0 0 .2em}
+.timeline .year{color:var(--accent-2);font-size:.88rem;letter-spacing:.12em}
+/* two column text */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:start}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.split img{aspect-ratio:4/3;object-fit:cover}
+@media (max-width:820px){.split{grid-template-columns:1fr}}
+/* criteria list */
+.criteria{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(235px,1fr))}
+.crit-item{background:#fff;border-left:3px solid var(--accent);border-radius:0 var(--radius) var(--radius) 0;padding:1.1rem 1.2rem}
+.crit-item h3{margin:0 0 .3em;font-size:1.08em}
+.crit-item p{margin:0;color:var(--ink-soft);font-size:.95em}
+/* faq */
+.faq{border-top:1px solid var(--mist)}
+.faq-item{border-bottom:1px solid var(--mist)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font-family:inherit;font-size:1.02rem;
+  color:var(--ink);padding:1.05rem 0;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"＋";color:var(--accent);font-size:1.1rem;transition:.3s;flex:none}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 0 1.1rem;color:var(--ink-soft);font-size:.96em}
+.faq-item.open .faq-a{display:block;animation:fade .35s ease}
+@keyframes fade{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+/* footer */
+.site-footer{background:var(--ink);color:#cfd8de;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.site-footer a{color:#e7eef2}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;margin-bottom:1.8rem}
+.footer-grid h3{color:#fff;font-size:1rem;letter-spacing:.1em}
+.footer-grid ul{list-style:none;margin:0;padding:0;font-size:.93rem}
+.footer-grid li{margin-bottom:.4rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);padding-top:1.1rem;font-size:.85rem;color:#9aa9b4;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+@media (max-width:820px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.footer-grid{grid-template-columns:1fr}}
+/* back to top */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--accent);color:#fff;border:0;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:.3s;z-index:60;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:#1f504e}
+/* toast */
+#toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,1.4rem);
+  background:var(--ink);color:#fff;padding:.62rem 1.25rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.35s;z-index:80;box-shadow:var(--shadow);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="logo" href="#top">中国水墨画电影</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#overview">美学概览</a></li>
+        <li><a href="#works">代表作品</a></li>
+        <li><a href="#timeline">风格脉络</a></li>
+        <li><a href="#craft">技法解析</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="seal">水墨 · 影像</span>
+        <h1>中国水墨画电影：在留白与气韵之间流动的光影</h1>
+        <p class="lead">中国水墨画电影把宣纸上的墨色层次、笔锋呼吸与大片留白，转译为可以被观看的时间。它不追求工笔式的闭合轮廓，而让山、水、舟、人随墨晕呼吸，在动与静之间形成东方式的诗意表达。</p>
+        <div class="tags" id="tagBar" role="group" aria-label="按主题筛选作品">
+          <button class="tag active" data-tag="全部">全部</button>
+          <button class="tag" data-tag="留白">留白</button>
+          <button class="tag" data-tag="气韵">气韵</button>
+          <button class="tag" data-tag="叙事">叙事</button>
+          <button class="tag" data-tag="数字水墨">数字水墨</button>
+        </div>
+        <a class="btn" href="#works">浏览代表作品</a>
+        <a class="btn ghost" href="#craft">看技法解析</a>
+      </div>
+      <figure class="hero-img">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1200&q=70" alt="晨雾中的层叠山峦与水面，呈现中国水墨画电影的留白意境" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="overview" class="sec-alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">美学概览</p>
+        <h2>为什么水墨能成为一种电影语言</h2>
+        <p>水墨的迷人之处，在于它用极少的笔墨容纳极多的空气。晕染的边界是柔的，人物轮廓常常隐入山形，观众因此获得了想象空间。中国水墨画电影把这种"不完全说尽"的处理方式带进叙事，让情绪从墨色浓淡里渗出来，而非靠台词宣告。</p>
+      </div>
+      <div class="split">
+        <div>
+          <p>从视觉结构看，水墨电影通常以三组关系组织画面：形与空、浓与淡、动与静。形越少，空越重要；浓墨负责锚定视线，淡墨负责呼吸；动势被水汽和风带入，静场则留给观众停顿。这种节奏感与传统长卷的观看方式天然接近。</p>
+          <p>在声音层面，水墨影像偏爱木质与丝弦的音色，留白段落的静默本身就是设计。许多作品把一段只有风声和水波的镜头留给观众，让人从"看故事"转向"看时间"。</p>
+          <p>当代创作则把水墨美学与三维、粒子、实时渲染结合，形成新的数字水墨表达。载体变化了，但强调气韵、讲究克制、尊重留白的判断标准依然稳定。</p>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1000&q=70" alt="浓雾中的树林与远山，对应中国水墨画电影的层次与气韵" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="works">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">代表作品</p>
+        <h2>值得反复观看的水墨影像作品</h2>
+        <p>以下作品按主题标签归类，可用搜索框检索片名或关键词，标签与搜索可同时生效。点击"点赞"或"收藏"可以看到状态变化。</p>
+      </div>
+      <div class="searchbar">
+        <label for="searchInput" class="visually-hidden" style="position:absolute;left:-9999px">搜索作品</label>
+        <input id="searchInput" type="search" placeholder="搜索片名、导演或主题词，例如：留白、长卷、山水" autocomplete="off">
+      </div>
+      <p class="count" id="resultCount">共 6 部作品</p>
+
+      <div class="grid" id="worksGrid">
+        <article class="card" data-tags="留白 气韵">
+          <figure><img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=70" alt="湖泊与群山远景，呼应水墨动画中的留白与气韵" loading="lazy"></figure>
+          <div class="card-body">
+            <p class="card-meta">水墨 · 电影长片</p>
+            <h3>《墨岭》</h3>
+            <p>以远山与孤舟为核心意象，用大段空镜承载旅人情绪，被认为是中国水墨画电影中留白运用的典型样本。</p>
+            <div class="card-actions">
+              <button class="like-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="num">128</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="叙事 气韵">
+          <figure><img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=70" alt="云雾缭绕的高山画面，对应水墨叙事电影的山水意象" loading="lazy"></figure>
+          <div class="card-body">
+            <p class="card-meta">水墨 · 叙事短片</p>
+            <h3>《渡口》</h3>
+            <p>全片以江水为叙事线索，人物对白极少，通过墨色由淡到浓的推进，呈现一段关于送别的故事。</p>
+            <div class="card-actions">
+              <button class="like-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="num">96</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="数字水墨 留白">
+          <figure><img src="https://images.unsplash.com/photo-1472214103451-9374bd1c798e?auto=format&fit=crop&w=800&q=70" alt="绿意山谷与雾气，呈现数字水墨影像的通透层次" loading="lazy"></figure>
+          <div class="card-body">
+            <p class="card-meta">数字水墨 · 实验影像</p>
+            <h3>《岚》</h3>
+            <p>使用粒子与实时渲染模拟墨在水中扩散的过程，把传统晕染转成可计算的动态形态，开创数字水墨的新路径。</p>
+            <div class="card-actions">
+              <button class="like-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="num">203</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="气韵 叙事">
+          <figure><img src="https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?auto=format&fit=crop&w=800&q=70" alt="林间小径与光影，对应水墨电影中的静谧气质" loading="lazy"></figure>
+          <div class="card-body">
+            <p class="card-meta">水墨 · 系列影像</p>
+            <h3>《听松》</h3>
+            <p>以松、风、雪三种元素构成章节，画面几乎不着颜色，只靠墨的干湿变化讲述季节轮换。</p>
+            <div class="card-actions">
+              <button class="like-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="num">74</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="留白 叙事">
+          <figure><img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=800&q=70" alt="山间湖面与远山轮廓，体现水墨长卷式构图" loading="lazy"></figure>
+          <div class="card-body">
+            <p class="card-meta">水墨 · 长卷式电影</p>
+            <h3>《长卷》</h3>
+            <p>横向移动的镜头模仿长卷展开的观看方式，观众随视角缓缓前行，在连续山水间完成一次时间旅行。</p>
+            <div class="card-actions">
+              <button class="like-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="num">151</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="数字水墨 气韵">
+          <figure><img src="https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=800&q=70" alt="雪山与薄雾，呈现数字水墨画面的清冷气韵" loading="lazy"></figure>
+          <div class="card-body">
+            <p class="card-meta">数字水墨 · 动画电影</p>
+            <h3>《纸上雪》</h3>
+            <p>把三维场景的表面处理成宣纸质感，人物动作保留手绘的顿挫感，探索数字水墨与动画电影的结合方式。</p>
+            <div class="card-actions">
+              <button class="like-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="num">117</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="empty" id="emptyState">没有找到匹配的作品，试试其他关键词，例如"留白"或"长卷"。</div>
+    </div>
+  </section>
+
+  <section id="timeline" class="sec-alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">风格脉络</p>
+        <h2>中国水墨画电影的发展线索</h2>
+      </div>
+      <ol class="timeline">
+        <li>
+          <span class="year">1950s—1960s</span>
+          <h3>技法奠基</h3>
+          <p>动画创作者开始系统研究水墨在胶片上的呈现方式，摸索分场墨色控制与多张叠片曝光，让笔下山水第一次真正"动"起来。</p>
+        </li>
+        <li>
+          <span class="year">1980s—1990s</span>
+          <h3>美学成熟</h3>
+          <p>水墨动画以短片形式走向成熟，留白、气韵、意象叙事成为稳定语汇，作品在国际影展获得关注，形成辨识度很高的东方影像符号。</p>
+        </li>
+        <li>
+          <span class="year">2000s—2010s</span>
+          <h3>载体转换</h3>
+          <p>数字绘制与三维技术进入制作流程，水墨不再局限于手绘胶片，部分作品尝试在三维空间里重建墨的扩散与渗透效果。</p>
+        </li>
+        <li>
+          <span class="year">2020s 至今</span>
+          <h3>数字水墨与新叙事</h3>
+          <p>实时渲染、粒子系统与短视频平台共同改变创作与传播方式，中国水墨画电影的美学语言进入更开放的实验状态，与游戏、展览、公共艺术相互渗透。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="craft">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">技法解析</p>
+        <h2>水墨影像创作的四个关键判断</h2>
+        <p>水墨并不等于"滤镜式的灰调"。真正的水墨美学需要在构图、层次、运动与声音上同时成立。</p>
+      </div>
+      <div class="criteria">
+        <div class="crit-item">
+          <h3>留白即构图</h3>
+          <p>空白不是没有内容，而是给情绪和想象留出位置。镜头的停留时长与画面空处比例，共同决定观众呼吸的频率。</p>
+        </div>
+        <div class="crit-item">
+          <h3>墨色有秩序</h3>
+          <p>焦、浓、重、淡、清五类墨色需要在时间轴上形成梯度，避免全片粘连在同一灰度里失去层次。</p>
+        </div>
+        <div class="crit-item">
+          <h3>运动讲顿挫</h3>
+          <p>笔触的起收会产生节奏，数字水墨若一味追求平滑，反而容易丢掉书写感与手的气息。</p>
+        </div>
+        <div class="crit-item">
+          <h3>声音作笔墨</h3>
+          <p>环境声、留白与器乐的取舍，与画面同等重要。恰当的静默能让墨的浓淡在观众心里继续流动。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="sec-alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">常见问答</p>
+        <h2>关于中国水墨画电影的疑问</h2>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">水墨画电影和普通动画电影最大的区别是什么？</button>
+          <div class="faq-a">区别主要在造型逻辑与叙事节奏。普通动画常以清晰的轮廓和明确动势推进，水墨画电影更依赖墨色层次、留白与静场来表达情绪，画面边界柔软，观众的想象参与度更高。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">数字水墨是否削弱了传统手绘的价值？</button>
+          <div class="faq-a">不会。数字水墨扩展了墨的扩散、粒子与实时交互等表现能力，而手绘在笔触顿挫和纸面质感上仍具优势。二者更多是互相借鉴关系，判断标准仍是气韵与克制。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">观看水墨电影需要专门的美术知识吗？</button>
+          <div class="faq-a">不需要。可以先从画面节奏和情绪感受入手，关注镜头停留多久、空处留了多少、声音什么时候安静下来，这些都能直接体会到。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么水墨影像常被用来表现时间与山水？</button>
+          <div class="faq-a">水墨绘画本就重视时序与气象变化，晨雾、暮霭、雪落都可在一片墨色里完成转换。用影像呈现这种变化，天然适合表现流动的时间与辽阔的山水。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>中国水墨画电影</h3>
+        <p style="font-size:.93rem;color:#aebbc4">专注水墨美学与影像创作的观察平台，记录从宣纸到银幕、从手绘到数字水墨的持续探索。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#overview">美学概览</a></li>
+          <li><a href="#works">代表作品</a></li>
+          <li><a href="#timeline">风格脉络</a></li>
+          <li><a href="#craft">技法解析</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>主题关键词</h3>
+        <ul>
+          <li>水墨动画电影</li>
+          <li>东方诗意影像</li>
+          <li>留白与气韵</li>
+          <li>数字水墨</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 中国水墨画电影 · 墨影志</span>
+      <span>以墨为影，以空为境</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"中国水墨画电影",
+  "url":"https://example.com/",
+  "description":"梳理中国水墨画电影的东方美学脉络，介绍经典作品、创作技法与当代数字水墨实践。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"墨影志"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', String(open));
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 当前锚点高亮 */
+  var sections = ['overview','works','timeline','craft','faq'];
+  var links = Array.prototype.slice.call(navLinks.querySelectorAll('a'));
+  function setCurrent(){
+    var y = window.scrollY + 140;
+    var cur = null;
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= y) cur = id;
+    });
+    links.forEach(function(a){
+      var href = a.getAttribute('href').slice(1);
+      if(href === cur){ a.setAttribute('aria-current','true'); }
+      else { a.removeAttribute('aria-current'); }
+    });
+  }
+  window.addEventListener('scroll', setCurrent, {passive:true});
+  setCurrent();
+
+  /* 搜索 + 标签筛选 */
+  var input = document.getElementById('searchInput');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#worksGrid .card'));
+  var tags = Array.prototype.slice.call(document.querySelectorAll('#tagBar .tag'));
+  var countEl = document.getElementById('resultCount');
+  var emptyEl = document.getElementById('emptyState');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var q = input.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var text = card.innerText.toLowerCase();
+      var tagStr = card.getAttribute('data-tags') || '';
+      var matchQ = !q || text.indexOf(q) > -1;
+      var matchT = activeTag === '全部' || tagStr.indexOf(activeTag) > -1;
+      var ok = matchQ && matchT;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    countEl.textContent = '共 ' + shown + ' 部作品';
+    emptyEl.style.display = shown === 0 ? 'block' : 'none';
+  }
+  input.addEventListener('input', applyFilter);
+  tags.forEach(function(t){
+    t.addEventListener('click', function(){
+      tags.forEach(function(x){ x.classList.remove('active'); });
+      t.classList.add('active');
+      activeTag = t.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1800);
+  }
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var num = btn.querySelector('.num');
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', String(liked));
+      var v = parseInt(num.textContent, 10);
+      num.textContent = liked ? v + 1 : v - 1;
+      showToast(liked ? '已喜欢这部作品' : '已取消喜欢');
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', String(saved));
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', String(open));
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 400) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
